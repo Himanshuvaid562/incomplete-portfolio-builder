@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #0b0f19;
+  color: #e5e7eb;
+}
+
+/* LOGIN */
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-card {
+  background: #111827;
+  padding: 40px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  border: 1px solid #1f2937;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  background: #020617;
+  border: 1px solid #1f2937;
+  color: white;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 10px;
+  background: #6366f1;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* LAYOUT */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #0f172a;
+  padding: 20px;
+}
+
+.nav {
+  padding: 10px;
+  color: #9ca3af;
+}
+
+.nav:hover {
+  background: #111827;
+  color: white;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+}
+
+.topbar input {
+  padding: 8px;
+  background: #111827;
+  border: 1px solid #1f2937;
+  color: white;
+}
+
+/* BUTTONS */
+button {
+  margin-right: 10px;
+  padding: 8px 14px;
+  background: #6366f1;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* TOAST */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #6366f1;
+  padding: 10px;
+  opacity: 0;
+}
+
+.toast.show {
+  opacity: 1;
+}

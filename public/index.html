@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <h2>⚡ Dashboard</h2>
+    <div class="nav">Projects</div>
+    <div class="nav">Analytics</div>
+    <div class="nav">Settings</div>
+  </aside>
+
+  <main class="main">
+
+    <div class="topbar">
+      <h1 id="title"></h1>
+      <input placeholder="Search..." oninput="filterProjects(this.value)">
+    </div>
+
+    <div class="actions">
+      <button onclick="toggleEdit()">Edit</button>
+      <button onclick="addProject()">Add</button>
+    </div>
+
+    <div class="grid" id="projects"></div>
+
+  </main>
+
+</div>
+
+<div class="toast" id="toast">Saved</div>
+
+<script src="app.js"></script>
+</body>
+</html>
